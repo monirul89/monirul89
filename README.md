@@ -8,7 +8,7 @@
 <li><a color="black" href="https://ficodesign.com">Fico</a> </li>
 <li><a color="black" href="https://izakaya.com.bd">izakaya_web</a> </li>
 <li><a color="black" href="https://erp.izakaya.com.bd">izakaya_erp</a></li>
-<li><a color="black" href="https://plat-forms.com">platform</a> </li>
+<li><a color="black" href="https://platformsart.com">Platformsart</a> </li>
 <li><a color="black" href="https://isho.com">ISHO E-commerce</a></li>
 <li><a color="black" href="https://ishodesignstudio.com">Design Studio</a></li>
 <li><a color="black" href="http://demo.dineaxis.com">Dineaxis erp</a></li>
